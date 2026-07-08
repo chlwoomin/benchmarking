@@ -53,3 +53,7 @@ python app.py
 ├── requirements.txt
 └── .env.example
 ```
+
+## TODO
+
+- [ ] YC 스타트업 정보 수집 — HackerNews 외에 YC 공식 회사 DB(`https://www.ycombinator.com/companies`) 스크래핑 또는 비공식 API(`https://yc-oss.github.io/api/batches/all.json`) 활용해서 배치·분야·한줄 소개 등 수집
